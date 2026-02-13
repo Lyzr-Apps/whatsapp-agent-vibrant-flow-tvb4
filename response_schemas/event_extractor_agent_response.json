@@ -1,0 +1,48 @@
+{
+  "agent_name": "Event Extractor Agent",
+  "agent_id": "698f3b3067f3dcb83eaa45ed",
+  "description": "Parses WhatsApp message content to identify and extract event details (title, date, time, location, description), then creates corresponding GitHub issues in the specified repository.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "events_found": "number",
+    "events": [
+      {
+        "title": "string",
+        "date": "string",
+        "time": "string",
+        "location": "string",
+        "description": "string",
+        "github_issue_url": "string",
+        "github_issue_number": "number",
+        "status": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "events_found": 0,
+    "events": [
+      {
+        "title": "Event title",
+        "date": "Event date",
+        "time": "Event time",
+        "location": "Event location",
+        "description": "Event description",
+        "github_issue_url": "URL of the created GitHub issue",
+        "github_issue_number": 0,
+        "status": "Export status - success or failed"
+      }
+    ],
+    "summary": "Summary of what was processed and exported"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

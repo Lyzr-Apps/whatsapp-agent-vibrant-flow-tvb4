@@ -1,0 +1,13 @@
+{
+  "agents": {
+    "event_extractor_agent": {
+      "agent_id": "698f3b3067f3dcb83eaa45ed",
+      "name": "Event Extractor Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "has_tools": true,
+      "tools": ["GITHUB_CREATE_AN_ISSUE"]
+    }
+  }
+}
